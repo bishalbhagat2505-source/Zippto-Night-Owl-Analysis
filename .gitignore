@@ -3,8 +3,12 @@ __pycache__/
 .venv/
 .streamlit/secrets.toml
 
-# Keep supplied and generated datasets on the local computer, not in public Git.
-data/raw/
-data/processed/
-outputs/*.csv
-outputs/*.parquet
+# Keep local datasets and generated tables out of the public repository.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/*
+!outputs/.gitkeep
+reports/*
+!reports/.gitkeep
