@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+
+# Keep supplied and generated datasets on the local computer, not in public Git.
+data/raw/
+data/processed/
+outputs/*.csv
+outputs/*.parquet
