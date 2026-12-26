@@ -1,0 +1,5 @@
+city,night_orders_observed,night_store_cost_inr,pre_store_contribution_per_order_inr,current_margin_per_order_inr,breakeven_orders_estimate,additional_orders_estimate,volume_multiple
+Bengaluru,10070,524400.0,46.47,-5.61,11285,1215,1.12
+Gurugram,5239,524400.0,44.85,-55.24,11692,6453,2.23
+Hyderabad,5061,524400.0,47.12,-56.49,11128,6067,2.2
+Mumbai,8973,524400.0,45.08,-13.36,11634,2661,1.3

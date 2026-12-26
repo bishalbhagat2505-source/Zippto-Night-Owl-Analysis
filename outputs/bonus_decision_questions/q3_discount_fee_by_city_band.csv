@@ -1,0 +1,17 @@
+city,hour_band,orders,avg_gmv_inr,avg_discount_inr,discount_margin_impact_per_order_inr,avg_delivery_fee_inr,delivery_fee_margin_contribution_per_order_inr,base_contribution_per_order_inr
+Bengaluru,Night (00-03),10070,477.32,10.74,-2.36,11.75,11.75,46.47
+Bengaluru,Morning (04-11),10267,573.55,11.27,-2.48,15.0,15.0,95.35
+Bengaluru,Afternoon (12-16),13182,582.58,12.12,-2.67,15.0,15.0,97.23
+Bengaluru,Evening (17-23),25230,570.51,11.65,-2.56,15.0,15.0,93.06
+Gurugram,Night (00-03),5239,471.39,10.92,-2.4,11.38,11.38,44.85
+Gurugram,Morning (04-11),5413,575.99,11.79,-2.59,15.0,15.0,95.64
+Gurugram,Afternoon (12-16),7121,581.65,11.96,-2.63,15.0,15.0,96.98
+Gurugram,Evening (17-23),13236,575.87,11.87,-2.61,15.0,15.0,94.35
+Hyderabad,Night (00-03),5061,478.21,11.08,-2.44,11.89,11.89,47.12
+Hyderabad,Morning (04-11),5523,570.68,11.85,-2.61,15.0,15.0,94.46
+Hyderabad,Afternoon (12-16),7035,575.41,11.29,-2.48,15.0,15.0,95.99
+Hyderabad,Evening (17-23),13023,576.9,12.06,-2.65,15.0,15.0,94.51
+Mumbai,Night (00-03),8973,472.94,10.77,-2.37,11.33,11.33,45.08
+Mumbai,Morning (04-11),9342,573.71,11.81,-2.6,15.0,15.0,95.36
+Mumbai,Afternoon (12-16),12097,576.83,11.42,-2.51,15.0,15.0,95.97
+Mumbai,Evening (17-23),22914,574.71,11.66,-2.56,15.0,15.0,94.0

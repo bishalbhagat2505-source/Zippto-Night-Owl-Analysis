@@ -1,0 +1,17 @@
+city,basket_quartile,orders,avg_gmv_inr,avg_discount_inr,avg_delivery_fee_inr,margin_per_order_after_store_cost_inr
+Bengaluru,Q1 lowest GMV,2517,247.7,7.18,12.11,-53.41
+Bengaluru,Q2,2518,373.32,9.98,11.82,-27.99
+Bengaluru,Q3,2517,502.79,12.85,11.6,-0.73
+Bengaluru,Q4 highest GMV,2518,785.4,12.96,11.45,59.7
+Gurugram,Q1 lowest GMV,1309,245.72,6.32,11.46,-102.49
+Gurugram,Q2,1310,367.58,10.13,11.22,-77.5
+Gurugram,Q3,1310,490.74,12.63,11.62,-51.14
+Gurugram,Q4 highest GMV,1310,781.35,14.6,11.22,10.12
+Hyderabad,Q1 lowest GMV,1265,247.1,7.21,11.34,-105.96
+Hyderabad,Q2,1265,375.43,9.69,12.25,-78.18
+Hyderabad,Q3,1265,502.89,12.58,11.74,-51.75
+Hyderabad,Q4 highest GMV,1266,787.18,14.81,12.2,9.88
+Mumbai,Q1 lowest GMV,2243,248.28,6.79,11.16,-60.89
+Mumbai,Q2,2243,370.88,10.07,11.4,-35.0
+Mumbai,Q3,2243,495.54,13.69,11.12,-9.31
+Mumbai,Q4 highest GMV,2244,776.93,12.53,11.64,51.71

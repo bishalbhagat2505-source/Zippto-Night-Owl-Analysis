@@ -1,0 +1,5 @@
+exposure,group,night_customers,repeat_customers_2plus_night_orders,night_repeat_rate_pct
+At least one late night order,Exposed,4327,4061,93.85
+At least one late night order,Not exposed,4641,3626,78.13
+At least one refunded night order,Exposed,1268,1207,95.19
+At least one refunded night order,Not exposed,7700,6480,84.16
