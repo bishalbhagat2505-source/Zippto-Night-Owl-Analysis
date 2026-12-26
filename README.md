@@ -22,6 +22,24 @@ The notebook and scripts expect the source files, including `orders.csv`, `custo
 1. Open `notebooks/01_data_quality.ipynb` from this project folder.
 2. Run notebook cells from top to bottom to inspect data issues and counts.
 3. Run `python src/profile_data.py` for the initial command-line profile.
-4. Run `python src/clean_data.py` to create local cleaned delivered orders and a cleaning audit in `data/processed/`.
+4. Run all cells in `notebooks/clean_data.ipynb` to create cleaned delivered orders, refunds, and a cleaning audit in `data/processed/`.
 
 Raw files are treated as read-only. Cleaning outputs are reproducible from the source data and code.
+
+## Run the analysis notebook and dashboard
+
+Install the visualization/dashboard packages in the Python environment used by Jupyter:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Open `notebooks/05_case_solution.ipynb` for the consolidated case story and charts. The dashboard uses the same local source and processed data files:
+
+```powershell
+streamlit run app/dashboard.py
+```
+
+Run all cells in `notebooks/clean_data.ipynb` first if the processed files are missing.
+
+The dashboard has three tabs: **Summary**, **Drill-down**, and **Ask the data**. The Drill-down tab follows the hierarchy **City → Hour band → Week → Order detail**; the City, hour-band, week, and experiment-group sidebar filters apply throughout. The Ask the data tab answers supported questions about filtered KPIs, city night margins, the free-delivery experiment, daytime-order comparisons, the four-week baseline forecast, basket quartiles, break-even volume, and late/refund repeat associations. It uses local project result tables and simple rule-based responses; it does not call an external AI service. The daytime comparison and four-week forecast are also explained in `notebooks/06_bonus_analysis.ipynb`.
