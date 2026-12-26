@@ -10,5 +10,14 @@ data/processed/*
 !data/processed/.gitkeep
 outputs/*
 !outputs/.gitkeep
-reports/*
-!reports/.gitkeep
+
+# Keep the key result tables available in the public project.
+!outputs/answer_table.csv
+!outputs/margin_by_city_hour_band.csv
+!outputs/bonus_night_analysis_summary.csv
+!outputs/bonus_day_orders_by_night_use.csv
+!outputs/bonus_four_week_night_forecast.csv
+
+# Keep the five bonus-question evidence tables in the repository.
+!outputs/bonus_decision_questions/
+!outputs/bonus_decision_questions/*.csv
