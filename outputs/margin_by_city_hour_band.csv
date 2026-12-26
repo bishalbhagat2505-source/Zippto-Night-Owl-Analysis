@@ -1,0 +1,17 @@
+city,hour_band,orders,night_store_cost_inr,contribution_margin_total_inr,contribution_margin_per_order_inr
+Bengaluru,Night (00-03),10070,524400.0,-56452.86,-5.61
+Bengaluru,Morning (04-11),10267,0.0,978988.09,95.35
+Bengaluru,Afternoon (12-16),13182,0.0,1281742.39,97.23
+Bengaluru,Evening (17-23),25230,0.0,2347867.49,93.06
+Gurugram,Night (00-03),5239,524400.0,-289421.9,-55.24
+Gurugram,Morning (04-11),5413,0.0,517693.12,95.64
+Gurugram,Afternoon (12-16),7121,0.0,690624.78,96.98
+Gurugram,Evening (17-23),13236,0.0,1248781.44,94.35
+Hyderabad,Night (00-03),5061,524400.0,-285900.42,-56.49
+Hyderabad,Morning (04-11),5523,0.0,521705.36,94.46
+Hyderabad,Afternoon (12-16),7035,0.0,675311.25,95.99
+Hyderabad,Evening (17-23),13023,0.0,1230859.83,94.51
+Mumbai,Night (00-03),8973,524400.0,-119917.87,-13.36
+Mumbai,Morning (04-11),9342,0.0,890890.31,95.36
+Mumbai,Afternoon (12-16),12097,0.0,1160997.33,95.97
+Mumbai,Evening (17-23),22914,0.0,2154020.17,94.0
