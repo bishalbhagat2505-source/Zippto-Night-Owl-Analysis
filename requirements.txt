@@ -1,2 +1,3 @@
-# Core analysis uses Python's standard library to keep the first profiling step lightweight.
-# We will add pinned analysis and dashboard packages once we choose the final dashboard stack.
+# Packages for the main case visuals and local interactive dashboard.
+matplotlib
+streamlit
