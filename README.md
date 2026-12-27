@@ -43,3 +43,20 @@ streamlit run app/dashboard.py
 Run all cells in `notebooks/clean_data.ipynb` first if the processed files are missing.
 
 The dashboard has three tabs: **Summary**, **Drill-down**, and **Ask the data**. The Drill-down tab follows the hierarchy **City → Hour band → Week → Order detail**; the City, hour-band, week, and experiment-group sidebar filters apply throughout. The Ask the data tab answers supported questions about filtered KPIs, city night margins, the free-delivery experiment, daytime-order comparisons, the four-week baseline forecast, basket quartiles, break-even volume, and late/refund repeat associations. It uses local project result tables and simple rule-based responses; it does not call an external AI service. The daytime comparison and four-week forecast are also explained in `notebooks/06_bonus_analysis.ipynb`.
+
+
+## Prepare Looker Studio data
+
+After running all cells in `notebooks/clean_data.ipynb`, run:
+
+```powershell
+python src/prepare_lookerstudio.py
+```
+
+This creates three local CSV sources in `outputs/lookerstudio_data/`:
+
+- `Orders.csv`: one cleaned delivered order per row, with GMV, refunds, costs, contribution margin, IST time fields, and dashboard dimensions.
+- `ExperimentUsers.csv`: all 42,000 assigned users, including users with zero orders, for experiment denominators and user-level metrics.
+- `ExperimentWeekly.csv`: free-delivery and control results by launch week for the novelty-effect view.
+
+Use `since_launch = True` as the default dashboard filter. These generated data exports are kept local and ignored by Git.
