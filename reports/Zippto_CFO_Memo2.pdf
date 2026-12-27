@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4913 >>
+stream
+0.055 0.12 0.2 rg 0 690 612 102 re f
+0.0 0.48 0.48 rg 0 686 612 4 re f
+0.55 0.83 0.82 rg BT /F2 10 Tf 1 0 0 1 42 754 Tm (ZIPPTO  /  NIGHT OWL) Tj ET
+1 1 1 rg BT /F2 21 Tf 1 0 0 1 42 728 Tm (CFO DECISION MEMO) Tj ET
+0.82 0.87 0.91 rg BT /F1 8 Tf 1 0 0 1 42 708 Tm (To: Chief Financial Officer     |     From: Data Analyst     |     Scope: 8 weeks since launch) Tj ET
+0.93 0.97 0.97 rg 42 610 528 58 re f
+0.0 0.48 0.48 rg 42 610 5 58 re f
+0.0 0.48 0.48 rg BT /F2 8 Tf 1 0 0 1 58 649 Tm (RECOMMENDATION) Tj ET
+0.055 0.12 0.2 rg BT /F2 12 Tf 1 0 0 1 58 631 Tm (Do not continue blanket free delivery for midnight orders.) Tj ET
+0.055 0.12 0.2 rg BT /F1 8 Tf 1 0 0 1 58 617 Tm (Keep night delivery under city-by-city review; test targeted offers only against incremental margin.) Tj ET
+0.055 0.12 0.2 rg BT /F2 10 Tf 1 0 0 1 42 588 Tm (WHAT THE DATA SAYS) Tj ET
+0.965 0.972 0.977 rg 42 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 42 530 m 206 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 52 561 Tm (NIGHT CM / ORDER) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 52 544 Tm (-INR 25.62) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 52 534 Tm (Day: +INR 94.88) Tj ET
+0.965 0.972 0.977 rg 220 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 220 530 m 384 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 230 561 Tm (NIGHT ORDER LIFT) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 230 544 Tm (+14.85%) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 230 534 Tm (CI: +0.067 to +0.126) Tj ET
+0.965 0.972 0.977 rg 398 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 398 530 m 562 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 408 561 Tm (MARGIN / USER) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 408 544 Tm (-INR 19.57) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 408 534 Tm (CI: -INR 20.96 to -INR 18.19) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 510 Tm (1) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 510 Tm (Night delivery is currently unprofitable after discounts, rider, packaging and) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 499 Tm (allocated store costs. All night-enabled store-nights were included, including 16) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 488 Tm (with no orders.) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 475 Tm (2) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 475 Tm (Random assignment was close to balanced. Free delivery increased night orders per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 464 Tm (assigned user from 0.6501 to 0.7467 \(p < 0.001\), but reduced contribution margin per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 453 Tm (assigned user by INR 19.57 \(p < 0.001\).) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 440 Tm (3) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 440 Tm (The lift faded: the night-order rate advantage was about 36.5% in week 1 and) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 429 Tm (approximately zero by week 8. Overall conversion and AOV differences were not) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 418 Tm (statistically clear.) Tj ET
+1 0.96 0.94 rg 42 362 528 40 re f
+0.77 0.24 0.18 rg 42 362 5 40 re f
+0.77 0.24 0.18 rg BT /F2 7 Tf 1 0 0 1 58 386 Tm (WHERE TO FOCUS) Tj ET
+0.055 0.12 0.2 rg BT /F2 9 Tf 1 0 0 1 58 372 Tm (Hyderabad has the weakest night margin: -INR 56.49/order. Gurugram is next at -INR 55.24.) Tj ET
+0.055 0.12 0.2 rg BT /F2 10 Tf 1 0 0 1 42 338 Tm (RISKS & NEXT ACTION) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 320 Tm (AOV is conditional on purchase; weekly novelty comparisons are descriptive. The readout) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 309 Tm (uses normal-approximation confidence intervals, and refund GMV reduces the goods-margin) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 298 Tm (component at the supplied 22% margin rate. The cost window spans 57 calendar nights.) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 284 Tm (Prioritize a targeted Hyderabad/Gurugram follow-up. Pre-specify contribution margin per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 273 Tm (assigned user as the primary outcome and city eligibility before the test.) Tj ET
+0.94 0.96 0.98 rg 42 218 528 39 re f
+0.0 0.48 0.48 rg BT /F2 7 Tf 1 0 0 1 54 242 Tm (BONUS ANALYSES) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 229 Tm (Also assessed daytime halo, city break-even volume, fee/discount effects, basket size,) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 219 Tm (and service-quality/refund associations with repeat ordering. Associations are not) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 209 Tm (causal.) Tj ET
+0.83 0.87 0.9 RG 1 w 42 199 m 570 199 l S
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 42 184 Tm (Basis: Zippto Night Owl notebooks: Unit Economics, Experiment Readout, and Additional Bonus Questions.) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 42 171 Tm (INR unless stated otherwise. Experiment intervals are 95% CIs; p-values are approximate.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5361
+%%EOF
