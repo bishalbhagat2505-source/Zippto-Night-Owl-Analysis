@@ -3,46 +3,49 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] /Count 10 >>
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R] /Count 11 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 15 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 16 0 R >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 16 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 17 0 R >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 17 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 18 0 R >>
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 18 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 19 0 R >>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 19 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 20 0 R >>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 20 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 21 0 R >>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 21 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 22 0 R >>
 endobj
 10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 22 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 23 0 R >>
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 23 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 24 0 R >>
 endobj
 12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 24 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 25 0 R >>
 endobj
 13 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 14 0 R /F2 15 0 R >> >> /Contents 26 0 R >>
 endobj
 14 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 15 0 obj
-<< /Length 3353 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+16 0 obj
+<< /Length 3579 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
 0.65 0.87 0.85 rg BT /F2 8 Tf 1 0 0 1 36 770 Tm (ZIPPTO NIGHT OWL / PROJECT REPORT) Tj ET
@@ -95,9 +98,12 @@ stream
 0 0.48 0.48 rg BT /F2 8 Tf 1 0 0 1 50 185 Tm (READING THE NUMBERS) Tj ET
 0.06 0.13 0.21 rg BT /F1 8 Tf 1 0 0 1 50 169 Tm (All money values are INR. Since-launch business metrics use cleaned delivered orders;) Tj ET
 0.06 0.13 0.21 rg BT /F1 8 Tf 1 0 0 1 50 158 Tm (experiment rates use all assigned users, including non-buyers.) Tj ET
+0.06 0.13 0.21 rg BT /F2 9 Tf 1 0 0 1 82 248 Tm (CFO memo) Tj ET
+0.38 0.44 0.50 rg BT /F1 8 Tf 1 0 0 1 82 235 Tm (Decision, evidence, risks, and recommended action - page 11) Tj ET
+0.86 0.90 0.93 RG 0.6 w 82 228 m 576 228 l S
 endstream
 endobj
-16 0 obj
+17 0 obj
 << /Length 3655 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -140,7 +146,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 36 353 Tm (-> business answers -> case/bonus analyses.) Tj ET
 endstream
 endobj
-17 0 obj
+18 0 obj
 << /Length 5271 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -212,7 +218,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8 Tf 1 0 0 1 50 101 Tm (misclassifying midnight-window orders and launch eligibility.) Tj ET
 endstream
 endobj
-18 0 obj
+19 0 obj
 << /Length 3381 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -258,7 +264,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 9 Tf 1 0 0 1 36 363 Tm (primary outcome.) Tj ET
 endstream
 endobj
-19 0 obj
+20 0 obj
 << /Length 3889 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -308,7 +314,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 36 154 Tm (with zero orders.) Tj ET
 endstream
 endobj
-20 0 obj
+21 0 obj
 << /Length 4788 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -388,7 +394,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 36 163 Tm (assumptions hold. This is a scenario calculation, not a demand forecast.) Tj ET
 endstream
 endobj
-21 0 obj
+22 0 obj
 << /Length 7033 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -489,7 +495,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.3 Tf 1 0 0 1 36 178 Tm (Normal-approximation confidence intervals and p-values are approximate.) Tj ET
 endstream
 endobj
-22 0 obj
+23 0 obj
 << /Length 4237 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -553,7 +559,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 36 170 Tm (the experiment question counts night orders per assigned user, not just night buyers.) Tj ET
 endstream
 endobj
-23 0 obj
+24 0 obj
 << /Length 4242 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -607,7 +613,7 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 50 102 Tm (do not support broad expansion. Fix city economics and retest targeted growth.) Tj ET
 endstream
 endobj
-24 0 obj
+25 0 obj
 << /Length 3967 >>
 stream
 0.06 0.13 0.21 rg 0 748 612 44 re f
@@ -665,35 +671,98 @@ stream
 0.06 0.13 0.21 rg BT /F1 8.5 Tf 1 0 0 1 50 286 Tm (lower under the offer, with its 95% interval below zero.) Tj ET
 endstream
 endobj
+26 0 obj
+<< /Length 4913 >>
+stream
+0.055 0.12 0.2 rg 0 690 612 102 re f
+0.0 0.48 0.48 rg 0 686 612 4 re f
+0.55 0.83 0.82 rg BT /F2 10 Tf 1 0 0 1 42 754 Tm (ZIPPTO  /  NIGHT OWL) Tj ET
+1 1 1 rg BT /F2 21 Tf 1 0 0 1 42 728 Tm (CFO DECISION MEMO) Tj ET
+0.82 0.87 0.91 rg BT /F1 8 Tf 1 0 0 1 42 708 Tm (To: Chief Financial Officer     |     From: Data Analyst     |     Scope: 8 weeks since launch) Tj ET
+0.93 0.97 0.97 rg 42 610 528 58 re f
+0.0 0.48 0.48 rg 42 610 5 58 re f
+0.0 0.48 0.48 rg BT /F2 8 Tf 1 0 0 1 58 649 Tm (RECOMMENDATION) Tj ET
+0.055 0.12 0.2 rg BT /F2 12 Tf 1 0 0 1 58 631 Tm (Do not continue blanket free delivery for midnight orders.) Tj ET
+0.055 0.12 0.2 rg BT /F1 8 Tf 1 0 0 1 58 617 Tm (Keep night delivery under city-by-city review; test targeted offers only against incremental margin.) Tj ET
+0.055 0.12 0.2 rg BT /F2 10 Tf 1 0 0 1 42 588 Tm (WHAT THE DATA SAYS) Tj ET
+0.965 0.972 0.977 rg 42 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 42 530 m 206 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 52 561 Tm (NIGHT CM / ORDER) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 52 544 Tm (-INR 25.62) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 52 534 Tm (Day: +INR 94.88) Tj ET
+0.965 0.972 0.977 rg 220 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 220 530 m 384 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 230 561 Tm (NIGHT ORDER LIFT) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 230 544 Tm (+14.85%) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 230 534 Tm (CI: +0.067 to +0.126) Tj ET
+0.965 0.972 0.977 rg 398 530 164 45 re f
+0.84 0.89 0.91 RG 0.7 w 398 530 m 562 530 l S
+0.35 0.41 0.47 rg BT /F2 7 Tf 1 0 0 1 408 561 Tm (MARGIN / USER) Tj ET
+0.055 0.12 0.2 rg BT /F2 14 Tf 1 0 0 1 408 544 Tm (-INR 19.57) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 408 534 Tm (CI: -INR 20.96 to -INR 18.19) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 510 Tm (1) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 510 Tm (Night delivery is currently unprofitable after discounts, rider, packaging and) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 499 Tm (allocated store costs. All night-enabled store-nights were included, including 16) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 488 Tm (with no orders.) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 475 Tm (2) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 475 Tm (Random assignment was close to balanced. Free delivery increased night orders per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 464 Tm (assigned user from 0.6501 to 0.7467 \(p < 0.001\), but reduced contribution margin per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 453 Tm (assigned user by INR 19.57 \(p < 0.001\).) Tj ET
+0.0 0.48 0.48 rg BT /F2 10 Tf 1 0 0 1 42 440 Tm (3) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 440 Tm (The lift faded: the night-order rate advantage was about 36.5% in week 1 and) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 429 Tm (approximately zero by week 8. Overall conversion and AOV differences were not) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 60 418 Tm (statistically clear.) Tj ET
+1 0.96 0.94 rg 42 362 528 40 re f
+0.77 0.24 0.18 rg 42 362 5 40 re f
+0.77 0.24 0.18 rg BT /F2 7 Tf 1 0 0 1 58 386 Tm (WHERE TO FOCUS) Tj ET
+0.055 0.12 0.2 rg BT /F2 9 Tf 1 0 0 1 58 372 Tm (Hyderabad has the weakest night margin: -INR 56.49/order. Gurugram is next at -INR 55.24.) Tj ET
+0.055 0.12 0.2 rg BT /F2 10 Tf 1 0 0 1 42 338 Tm (RISKS & NEXT ACTION) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 320 Tm (AOV is conditional on purchase; weekly novelty comparisons are descriptive. The readout) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 309 Tm (uses normal-approximation confidence intervals, and refund GMV reduces the goods-margin) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 298 Tm (component at the supplied 22% margin rate. The cost window spans 57 calendar nights.) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 284 Tm (Prioritize a targeted Hyderabad/Gurugram follow-up. Pre-specify contribution margin per) Tj ET
+0.12 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 42 273 Tm (assigned user as the primary outcome and city eligibility before the test.) Tj ET
+0.94 0.96 0.98 rg 42 218 528 39 re f
+0.0 0.48 0.48 rg BT /F2 7 Tf 1 0 0 1 54 242 Tm (BONUS ANALYSES) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 229 Tm (Also assessed daytime halo, city break-even volume, fee/discount effects, basket size,) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 219 Tm (and service-quality/refund associations with repeat ordering. Associations are not) Tj ET
+0.12 0.17 0.23 rg BT /F1 7.5 Tf 1 0 0 1 54 209 Tm (causal.) Tj ET
+0.83 0.87 0.9 RG 1 w 42 199 m 570 199 l S
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 42 184 Tm (Basis: Zippto Night Owl notebooks: Unit Economics, Experiment Readout, and Additional Bonus Questions.) Tj ET
+0.35 0.41 0.47 rg BT /F1 7 Tf 1 0 0 1 42 171 Tm (INR unless stated otherwise. Experiment intervals are 95% CIs; p-values are approximate.) Tj ET
+endstream
+endobj
 xref
-0 25
+0 27
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000173 00000 n 
-0000000312 00000 n 
-0000000451 00000 n 
-0000000590 00000 n 
-0000000729 00000 n 
-0000000868 00000 n 
-0000001007 00000 n 
-0000001146 00000 n 
-0000001286 00000 n 
-0000001426 00000 n 
-0000001566 00000 n 
-0000001637 00000 n 
+0000000180 00000 n 
+0000000319 00000 n 
+0000000458 00000 n 
+0000000597 00000 n 
+0000000736 00000 n 
+0000000875 00000 n 
+0000001014 00000 n 
+0000001153 00000 n 
+0000001293 00000 n 
+0000001433 00000 n 
+0000001573 00000 n 
 0000001713 00000 n 
-0000005119 00000 n 
-0000008827 00000 n 
-0000014151 00000 n 
-0000017585 00000 n 
-0000021527 00000 n 
-0000026368 00000 n 
-0000033454 00000 n 
-0000037744 00000 n 
-0000042039 00000 n 
+0000001784 00000 n 
+0000001860 00000 n 
+0000005492 00000 n 
+0000009200 00000 n 
+0000014524 00000 n 
+0000017958 00000 n 
+0000021900 00000 n 
+0000026741 00000 n 
+0000033827 00000 n 
+0000038117 00000 n 
+0000042412 00000 n 
+0000046432 00000 n 
 trailer
-<< /Size 25 /Root 1 0 R >>
+<< /Size 27 /Root 1 0 R >>
 startxref
-46059
+51398
 %%EOF
